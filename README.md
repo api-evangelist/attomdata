@@ -97,17 +97,11 @@ Everything profiled for ATTOM is published on APIs.io rather than in this reposi
 
 Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
 
-#### GraphQL (1)
-
-GraphQL schemas.
-
-- [Moved to /providers/attomdata/](https://apis.io/graphqls/attomdata/attomdata-graphql/)
-
 #### Agentic access (1)
 
 Which operations an agent can call, which act, and which need a human in the loop.
 
-- [Attomdata Agentic Access](https://apis.io/agentic-access/attomdata/attomdata-agentic-access/)
+- [ATTOM Agentic Access](https://apis.io/agentic-access/attomdata/attomdata-agentic-access/)
 
 #### JSON Schema (6)
 
@@ -180,26 +174,26 @@ Spectral rulesets for the provider's contracts.
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [Attomdata Authentication](https://apis.io/security/attomdata/attomdata-authentication/)
-- [Attomdata Domain Security](https://apis.io/security/attomdata/attomdata-domain-security/)
+- [ATTOM Authentication](https://apis.io/security/attomdata/attomdata-authentication/)
+- [ATTOM Domain Security](https://apis.io/security/attomdata/attomdata-domain-security/)
 
 #### Plans and pricing (1)
 
 Published plans, tiers and prices.
 
-- [Attomdata Plans Pricing](https://apis.io/plans/attomdata/attomdata-plans-pricing/)
+- [ATTOM Plans Pricing](https://apis.io/plans/attomdata/attomdata-plans-pricing/)
 
 #### Rate limits (1)
 
 Published request limits.
 
-- [Attomdata Rate Limits](https://apis.io/rate-limits/attomdata/attomdata-rate-limits/)
+- [ATTOM Rate Limits](https://apis.io/rate-limits/attomdata/attomdata-rate-limits/)
 
 #### FinOps (1)
 
 What the API costs to run, by operation.
 
-- [Attomdata Finops](https://apis.io/finops/attomdata/attomdata-finops/)
+- [ATTOM Finops](https://apis.io/finops/attomdata/attomdata-finops/)
 
 ## Where to find this API
 
@@ -209,6 +203,8 @@ Links to the company's own pages. This repository publishes no copy of their spe
 - [Documentation](https://api.developer.attomdata.com/docs)
 - [Support](https://www.attomdata.com/contact-us/)
 - [Blog](https://www.attomdata.com/news/most-recent/)
+- [Terms of service](https://www.attomdata.com/terms-of-use/)
+- [Privacy policy](https://www.attomdata.com/privacy/)
 
 ## API Evangelist rating
 
