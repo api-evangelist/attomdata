@@ -64,7 +64,7 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-ATTOM is a property-data provider. Its API covers assessments, automated valuation models, sales and transaction history, building permits, foreclosures, owner and boundary data, school and community attributes, and property events.
+ATTOM is the premier provider of AI‑ready property and real estate data, offering a one‑stop shop for premium property information with flexible delivery solutions. Its APIs deliver assessments, automated valuation models, sales and transaction history, building permits, foreclosures, owner and boundary data, school and community attributes, and property events, supporting AI agents, cloud delivery, and bulk licensing.
 
 **Areas:** Real Estate · Property Data · Property Intelligence · Mortgage · AVM · Foreclosure · Transaction · Owner Data · Building Permits · Geospatial · Boundaries · Demographics
 
@@ -208,18 +208,18 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 43.3** — developing · rubric 0.25.0 · scored 2026-10-23
+**Kin Score 44.5** — developing · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
-| Discoverability | 71.4 |
-| Contract quality | 65.5 |
+| Discoverability | 78.6 |
+| Contract quality | 74.0 |
 | Contract governance | 27.3 |
-| Operational transparency | 5.3 |
+| Operational transparency | 4.8 |
 | Developer ergonomics | 59.5 |
-| Access clarity | 21.1 |
+| Access clarity | 17.0 |
 
-**Agent readiness 24.1** — agent-aware
+**Agent readiness 49.1** — agent-native
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -227,10 +227,10 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Agentic Access | derived (partial credit) |
 | Reversibility Documented | na |
 | MCP Server | — |
-| Auth Clarity | bearer (partial credit) |
+| Auth Clarity | served (partial credit) |
 | Idempotency | na |
-| Error Semantics | — |
-| OpenAPI Examples | documented (partial credit) |
+| Error Semantics | verified |
+| OpenAPI Examples | partial |
 | Rate Limit Signal | derived (partial credit) |
 | Event Surface Described | — |
 | Agent Skills | — |
@@ -238,14 +238,19 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Consent Identity | — |
 | Agent Card | — |
 | Dry Run Mode | na |
-| Delegated Identity | — |
-| Protected Resource Metadata | — |
-| Dynamic Client Registration | — |
+| Delegated Identity | served (partial credit) |
+| Protected Resource Metadata | verified |
+| Dynamic Client Registration | yes |
 | Agentic Commerce | — |
 | Pagination Ratio | na |
 | Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
-**Regulatory alignment 14.9** — Insurance
+**Regulatory alignment 9.6** — Insurance
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/attomdata/](https://apis.io/providers/attomdata/).
 
